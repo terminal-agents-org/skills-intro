@@ -1,0 +1,8 @@
+Brainstorm: Team Productivity Improvements
+
+- Weekly async standups instead of daily meetings
+- Shared template library for common documents
+- Rotate "documentation day" — one person per sprint focuses on docs
+- Automate release notes from commit messages
+- Set up a team knowledge base (wiki or shared repo)
+- Friday "demo and learn" sessions — 15 min each, informal

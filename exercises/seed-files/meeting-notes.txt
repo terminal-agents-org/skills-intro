@@ -1,0 +1,13 @@
+Project Sync — April 3, 2026
+
+Attendees: Sam, Jordan, Alex
+
+Updates:
+- Sam: Dashboard redesign is 80% done. Needs accessibility review.
+- Jordan: API rate limiting deployed to staging. Load test scheduled Friday.
+- Alex: Onboarding docs rewritten. Ready for team review.
+
+Action items:
+- Sam to schedule accessibility review by Wednesday
+- Jordan to share load test results in Slack
+- Alex to send docs link to the team
